@@ -12,7 +12,7 @@
   "standalone",
   "minimal-ui"
  ],
- "background_color": "#e3d6c8",
+ "background_color": "#FFFFFF",
  "theme_color": "#FFFFFF",
  "icons": [
   {
